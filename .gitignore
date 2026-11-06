@@ -1,0 +1,23 @@
+# Build products
+app/.build/
+build/
+DerivedData/
+*.xcodeproj
+
+# Runtime assets: firmware images, engine and per-device flash state.
+# See README.md for where these files go.
+runtime/engine/
+runtime/firmware/
+runtime/factory/
+runtime/instances/
+miwear.*.bin
+
+# Local tooling and scratch work
+toolchain/
+ref/
+work/
+.venv/
+jdk.tar.gz
+*.zip
+
+.DS_Store

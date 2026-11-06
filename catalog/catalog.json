@@ -1,0 +1,148 @@
+{
+  "schema": "vela.catalog.v1",
+  "updated": "2026-10-30",
+  "engine": {
+    "machine": "bes1503",
+    "family": "BES best15xx (Cortex-M33)"
+  },
+  "devices": [
+    {
+      "id": "band10pro",
+      "name": "小米手环 10 Pro",
+      "code": "miwear.watch.p67cn",
+      "family": "band-67",
+      "category": "band",
+      "display": [336, 480],
+      "board": "p67cn",
+      "machine": "bes1503",
+      "firmware": "3.101.043",
+      "status": "verified",
+      "identity": ["did", "psn", "key", "mac_bt", "sku"]
+    },
+    {
+      "id": "band11",
+      "name": "小米手环 11 NFC",
+      "code": "miwear.watch.q66nfc",
+      "family": "band-66",
+      "category": "band",
+      "display": [212, 520],
+      "board": "q66nfc",
+      "machine": "bes1503",
+      "firmware": "4.100.139",
+      "status": "ported-upstream",
+      "identity": ["did", "psn", "key", "mac_bt", "sku"]
+    },
+    {
+      "id": "band11-cn",
+      "name": "小米手环 11",
+      "code": "miwear.watch.q66cn",
+      "family": "band-66",
+      "category": "band",
+      "display": [212, 520],
+      "board": "q66cn",
+      "machine": "bes1503",
+      "status": "planned",
+      "identity": ["did", "psn", "key", "mac_bt", "sku"]
+    },
+    {
+      "id": "band10",
+      "name": "小米手环 10",
+      "code": "miwear.watch.o66cn",
+      "family": "band-66",
+      "category": "band",
+      "machine": "best1502p",
+      "status": "planned",
+      "identity": ["did", "psn", "key", "mac_bt", "sku"]
+    },
+    {
+      "id": "band10-nfc",
+      "name": "小米手环 10 NFC",
+      "code": "miwear.watch.o66nfc",
+      "family": "band-66",
+      "category": "band",
+      "machine": "best1502p",
+      "status": "planned",
+      "identity": ["did", "psn", "key", "mac_bt", "sku"]
+    },
+    {
+      "id": "band9",
+      "name": "小米手环 9",
+      "code": "miwear.watch.n66cn",
+      "family": "band-66",
+      "category": "band",
+      "machine": "best1502p",
+      "status": "planned",
+      "identity": ["did", "psn", "key", "mac_bt", "sku"]
+    },
+    {
+      "id": "band9-pro",
+      "name": "小米手环 9 Pro",
+      "code": "miwear.watch.n67cn",
+      "family": "band-67",
+      "category": "band",
+      "machine": "best1502p",
+      "status": "planned",
+      "identity": ["did", "psn", "key", "mac_bt", "sku"]
+    },
+    {
+      "id": "band8-pro",
+      "name": "小米手环 8 Pro",
+      "code": "lchz.watch.m67",
+      "family": "band-67-other",
+      "category": "band",
+      "machine": null,
+      "status": "unsupported",
+      "identity": ["did", "psn", "key", "mac_bt", "sku"]
+    },
+    {
+      "id": "watch-s3",
+      "name": "小米手表 S3",
+      "code": "mijia.watch.n62",
+      "family": "watch-62",
+      "category": "watch",
+      "machine": null,
+      "status": "unsupported",
+      "identity": ["did", "psn", "key", "mac_bt", "sku"]
+    },
+    {
+      "id": "watch-s4",
+      "name": "小米手表 S4",
+      "code": "mijia.watch.o62",
+      "family": "watch-62",
+      "category": "watch",
+      "machine": null,
+      "status": "unsupported",
+      "identity": ["did", "psn", "key", "mac_bt", "sku"]
+    },
+    {
+      "id": "watch-s5",
+      "name": "小米手表 S5 (46mm)",
+      "code": "miwear.watch.p62",
+      "family": "watch-62",
+      "category": "watch",
+      "machine": null,
+      "status": "unsupported",
+      "identity": ["did", "psn", "key", "mac_bt", "sku"]
+    },
+    {
+      "id": "redmi-watch5",
+      "name": "REDMI Watch 5",
+      "code": "miwear.watch.o65",
+      "family": "watch-65",
+      "category": "watch",
+      "machine": null,
+      "status": "unsupported",
+      "identity": ["did", "psn", "key", "mac_bt", "sku"]
+    },
+    {
+      "id": "redmi-watch6",
+      "name": "REDMI Watch 6",
+      "code": "miwear.watch.p65",
+      "family": "watch-65",
+      "category": "watch",
+      "machine": null,
+      "status": "unsupported",
+      "identity": ["did", "psn", "key", "mac_bt", "sku"]
+    }
+  ]
+}
